@@ -7,7 +7,7 @@ import streamlit as st
 
 st.set_page_config(page_title='Customer Churn Prediction',page_icon='📊',layout='centered')
 st.title('Customer Churn Prediction')
-st.caption('Obinna Ani | Tech4Youth AI & Machine Learning capstone')
+st.caption('Okpulor Ifunanyachukwu Esther | Tech4Youth AI & Machine Learning capstone')
 st.write('Identify telecom customers at risk of leaving so retention teams can prioritize outreach. Compare two classifiers and evaluate how many actual churners are correctly detected.')
 MODEL_PATH=Path(__file__).resolve().parent/'artifacts'/'model.joblib'
 @st.cache_resource

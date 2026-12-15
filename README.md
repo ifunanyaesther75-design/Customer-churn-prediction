@@ -34,7 +34,7 @@ The combined notebook contains an explanation before every code cell, in the sty
 
 Churn recall and accuracy (required), plus precision, F1 and confusion matrix. The winner is chosen on training-only CV recall, not test performance.
 
-After running the notebook, inspect `artifacts/model_comparison.csv`, `artifacts/metrics.json` and the exported figures. The notebook prints plain-language explanations of the observed metrics. Update this section with the measured values and link to the actual chart files before submitting. Do not report estimates as measured results.
+After running the notebook, inspect `artifacts/model_comparison.csv`, `artifacts/metrics.json` and the exported figures. The notebook prints plain-language explanations of the observed metrics. 
 
 ## 5. Repository structure
 
@@ -87,17 +87,17 @@ The app loads the model from `artifacts/model.joblib` using `st.cache_resource`.
 ## 8. Deployment and submission
 
 1. Run all notebook cells with the official dataset and verify the saved-model reload check.
-2. Push the entire repository, including generated model and metrics, to a public GitHub repository under `mrbenzeal`.
+2. Push the entire repository, including generated model and metrics, to a public GitHub repository under `ifunanyaesther75-design`.
 3. Open [Streamlit Community Cloud](https://share.streamlit.io/), create an app using that repository and choose `streamlit_app.py` as the entrypoint. Use Python 3.12 or 3.13 if offered.
 4. Test the deployed app in a signed-out browser, including all inputs and prediction output.
 5. Add the verified `.streamlit.app` URL to this README and submit it together with the verified public GitHub URL.
 
 - Repository target: `https://github.com/ifunanyaesther75-design/Customer-churn-prediction` 
-- Live app: pending deployment.
+- Live app: `https://customer-churn-prediction-by-ifunanyaesther75-design.streamlit.app`
 
 ## 9. Application demonstration
 
-[Open Streamlit application](https://customer-churn-prediction-by-mrbenzeal.streamlit.app). Enter tenure, contract type and monthly charges, then submit the form to review the churn estimate.
+[Open Streamlit application](https://customer-churn-prediction-by-ifunanyaesther75-design.streamlit.app/). Enter tenure, contract type and monthly charges, then submit the form to review the churn estimate.
 
 The URL is listed in the original repository; I checked public access before sharing.
 

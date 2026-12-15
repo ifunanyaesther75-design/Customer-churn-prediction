@@ -1,0 +1,8 @@
+{
+  "selected_model": "Logistic Regression",
+  "test_rows": 1409,
+  "accuracy": 0.7189496096522356,
+  "precision": 0.4819672131147541,
+  "recall": 0.786096256684492,
+  "f1": 0.5975609756097561
+}

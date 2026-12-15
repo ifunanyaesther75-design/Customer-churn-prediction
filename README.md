@@ -46,7 +46,6 @@ Customer-Churn-Prediction/
 ├── requirements-dev.txt          # Notebook/test dependencies
 ├── data/README.md                # Official dataset instructions
 ├── artifacts/README.md           # Model and evaluation output instructions
-├── .gitignore
 └── README.md
 ```
 

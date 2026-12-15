@@ -1,6 +1,6 @@
 # Customer Churn Prediction
 
-**Obinna Ani** · [GitHub: mrbenzeal](https://github.com/mrbenzeal)  
+**Okpulor Ifunanyachukwu Esther** · [GitHub: ifunanyaesther75-design](https://github.com/ifunanyaesther75-design)  
 Tech4Youth Advanced ICT Skills Training Programme | AI & Machine Learning Track | TechQuest STEM Academy
 
 ## 1. Project overview
@@ -92,7 +92,7 @@ The app loads the model from `artifacts/model.joblib` using `st.cache_resource`.
 4. Test the deployed app in a signed-out browser, including all inputs and prediction output.
 5. Add the verified `.streamlit.app` URL to this README and submit it together with the verified public GitHub URL.
 
-- Repository target: `https://github.com/mrbenzeal/Customer-Churn-Prediction` (not verified or published by this package).
+- Repository target: `https://github.com/ifunanyaesther75-design/Customer-churn-prediction` 
 - Live app: pending deployment.
 
 ## 9. Application demonstration
